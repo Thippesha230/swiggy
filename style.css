@@ -1,0 +1,471 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    background-color: #FF5200;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 120px;
+    padding: 0 10%;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    height: 55px;
+    width: 190px;
+    object-fit: contain;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.head a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+}
+
+.App {
+    height: 58px;
+    width: 180px;
+    border-radius: 15px;
+    border: 2px solid white;
+    background-color: #FF5200;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.signin {
+    height: 58px;
+    width: 160px;
+    border-radius: 15px;
+    background-color: black;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    padding-top: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 28px;
+}
+
+.search-container input {
+    height: 70px;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    border-radius: 18px;
+    background-color: white;
+    font-size: 18px;
+}
+
+.search-container .Searchfirst {
+    width: 365px;
+}
+
+.search-container .searchsecond {
+    width: 580px;
+}
+
+.search-container input::placeholder {
+    color: #93989c;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 65px;
+    position: relative;
+    z-index: 1;
+}
+
+.cards img {
+    width: 30%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.left-image {
+    position: absolute;
+    left: 0;
+    top: 120px;
+    width: 230px;
+    height: 480px;
+    object-fit: contain;
+    z-index: 0;
+}
+
+.right-image {
+    position: absolute;
+    right: 0;
+    top: 120px;
+    width: 230px;
+    height: 480px;
+    object-fit: contain;
+    z-index: 0;
+}
+
+.cards-scroll {
+    width: 85%;
+    height: 18px;
+    margin: 35px auto 15px;
+    background-color: white;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    border-radius: 2px;
+    color: white;
+}
+
+.food-section {
+    background-color: white;
+    padding: 70px 10%;
+}
+
+.food-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.food-heading h2 {
+    font-size: 28px;
+    color: #202020;
+    font-weight: 700;
+}
+
+.arrows {
+    display: flex;
+    gap: 15px;
+}
+
+.arrows button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background-color: #eeeeee;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.food-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.food-items::-webkit-scrollbar {
+    height: 7px;
+}
+
+.food-items::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+.food-item {
+    min-width: 150px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.food-item img {
+    width: 150px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.food-item p {
+    font-size: 22px;
+    color: #414141;
+    margin-top: 10px;
+}
+
+.instamart-section {
+    background-color: white;
+    padding: 40px 9%;
+    margin-top: 30px;
+}
+
+.instamart-section h2,
+.dineout-section h2 {
+    font-size: 23px;
+    font-family: sans-serif;
+    margin-bottom: 30px;
+    color: #202020;
+}
+
+.grocery-container {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    padding-bottom: 15px;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.grocery-container::-webkit-scrollbar {
+    display: none;
+}
+
+.grocery-item {
+    min-width: 125px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.grocery-item img {
+    width: 115px;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.grocery-item p {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: sans-serif;
+    margin-top: 10px;
+    white-space: normal;
+}
+
+.dineout-section {
+    background-color: white;
+    padding: 40px 9%;
+    margin-top: 30px;
+}
+
+.restaurant-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    padding-bottom: 15px;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.restaurant-container::-webkit-scrollbar {
+    display: none;
+}
+
+.restaurant-card {
+    min-width: 290px;
+    width: 290px;
+    flex-shrink: 0;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    overflow: hidden;
+    font-family: sans-serif;
+    padding-bottom: 15px;
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.restaurant-card h3 {
+    font-size: 18px;
+    margin: 12px 10px;
+}
+
+.restaurant-card p {
+    font-size: 13px;
+    color: #666;
+    margin: 8px 10px;
+}
+
+.restaurant-card div {
+    background-color: #c8f5e6;
+    color: #11966d;
+    padding: 10px;
+    margin: 12px 10px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.app-banner {
+    width: 85%;
+    margin: 30px auto 55px;
+}
+
+.app-banner img {
+    width: 100%;
+    height: 285px;
+    object-fit: cover;
+    display: block;
+}
+
+.cities-section {
+    width: 85%;
+    margin: 55px auto 70px;
+    font-family: sans-serif;
+    background: white;
+}
+
+.cities-section h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.cities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.cities-grid button {
+    height: 48px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cities-grid .show-more {
+    color: #ff5200;
+}
+
+.footer {
+    background: #f1f0f5;
+    padding: 45px 14%;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    font-family: sans-serif;
+}
+
+.footer-logo img {
+    width: 140px;
+    filter: brightness(0) saturate(100%) invert(39%) sepia(97%) saturate(3567%) hue-rotate(1deg);
+}
+
+.footer-logo p {
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+    white-space: nowrap;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+}
+
+.footer-column a:hover {
+    color: #ff5200;
+}
+
+.download-section {
+    width: 100%;
+    height: 145px;
+    background-color: #f1f0f5;
+    padding: 30px 50px;
+}
+
+.download-section hr {
+    border: none;
+    border-top: 1px solid #aaa;
+    width: 100%;
+}
+
+.download-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.download-content h3 {
+    font-size: 18px;
+    font-family: sans-serif;
+    color: #3d3d3d;
+    margin-right: 5px;
+}
+
+.download-content img {
+    width: 165px;
+    height: 52px;
+    object-fit: contain;
+    cursor: pointer;
+}
